@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumière Bakery - Coffee</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="HW.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#5a3d31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Menu</a></li>
+                <li><a href="Coffee.html" class="active">Coffee</a></li>
+                <li><a href="Breads.html">Breads</a></li>
+                <li><a href="Cakes.html">Cakes</a></li>
+                <li><a href="Store.html">Store <span class="chevron">▼</span></a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <span style="cursor:pointer;">🔍</span>
+                <span style="cursor:pointer; margin-left:15px;">🛒</span>
+            </div>
+        </nav>
+
+        <section class="products-section">
+            <header class="section-header" style="margin-top: 40px;">
+                <h2 class="section-title">Our Coffee Selection</h2>
+            </header>
+            
+            <div class="products-grid">
+                <!-- Coffee 1 -->
+                <article class="product-card">
+                    <div class="image-wrapper">
+                        <img src="C3.jpg" alt="Iced Caramel Macchiato">
+                        <div class="overlay"><button class="quick-view">Quick View</button></div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Iced Caramel Macchiato</h4>
+                        <p>Caramel drizzle over a shot of espresso and steamed milk.</p>
+                        <div class="price-row"><span class="price">$5.25</span><button class="add-btn" aria-label="Add to cart">+</button></div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="image-wrapper">
+                        <img src="C2.jpg" alt="Iced Coffee">
+                        <div class="overlay"><button class="quick-view">Quick View</button></div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Iced Coffee</h4>
+                        <p>Classic coffee with a refreshing twist.</p>
+                        <div class="price-row"><span class="price">$7.00</span><button class="add-btn" aria-label="Add to cart">+</button></div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="image-wrapper">
+                        <img src="C1.jpg" alt="Iced Coffee">
+                        <div class="overlay"><button class="quick-view">Quick View</button></div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Iced Coffee</h4>
+                        <p>delicious and healthy recipes for everyone.</p>
+                        <div class="price-row"><span class="price">$4.50</span><button class="add-btn" aria-label="Add to cart">+</button></div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1495474472201-447551fa12bc?auto=format&fit=crop&q=80&w=800" alt="Flat White">
+                        <div class="overlay"><button class="quick-view">Quick View</button></div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Artisan Flat White</h4>
+                        <p>Double shot of espresso blended with micro-foamed milk for a velvety texture.</p>
+                        <div class="price-row"><span class="price">$4.80</span><button class="add-btn" aria-label="Add to cart">+</button></div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1536514072410-5019a3c69182?auto=format&fit=crop&q=80&w=800" alt="Matcha Latte">
+                        <div class="overlay"><button class="quick-view">Quick View</button></div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Matcha Green Tea Latte</h4>
+                        <p>Premium ceremonial grade matcha whisked with your choice of steamed milk.</p>
+                        <div class="price-row"><span class="price">$5.50</span><button class="add-btn" aria-label="Add to cart">+</button></div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
